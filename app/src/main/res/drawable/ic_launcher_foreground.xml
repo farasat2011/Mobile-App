@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- White Medical Cross Base -->
+    <!-- Vertical bar -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,28 L60,28 A4,4 0 0,1 64,32 L64,76 A4,4 0 0,1 60,80 L48,80 A4,4 0 0,1 44,76 L44,32 A4,4 0 0,1 48,28 Z" />
+    <!-- Horizontal bar -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,48 L80,48 A4,4 0 0,1 84,52 L84,56 A4,4 0 0,1 80,60 L28,60 A4,4 0 0,1 24,56 L24,52 A4,4 0 0,1 28,48 Z" />
+    
+    <!-- Emerald Capsule Overlay Angle (combines medicine capsule + digital pulse) -->
+    <!-- Top-left half of capsule (Teal) -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M38,40 C33,45 33,53 38,58 L46,66 L56,56 L48,48 L38,40 Z" />
+    <!-- Bottom-right half of capsule (Bright Mint/White) -->
+    <path
+        android:fillColor="#34D399"
+        android:pathData="M56,56 L66,66 C71,71 79,71 84,66 C89,61 89,53 84,48 L74,38 L64,48 L56,56 Z" />
+    
+    <!-- Inner Cross Core Accent -->
+    <path
+        android:fillColor="#004D40"
+        android:pathData="M50,50 L58,50 L58,58 L50,58 Z" />
+        
+    <!-- Digital Heartbeat/Management Node Line -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M34,54 L44,54 L49,44 L55,64 L60,54 L74,54" />
+        
+</vector>
